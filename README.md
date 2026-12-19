@@ -36,7 +36,7 @@ I built a searchable catalogue of historic monuments using PHP and MySQL. Visito
 
 - **Bachelor’s degree in Cybersecurity** · FST Fès · 2026–2027, in progress
 - **DEUST in Computer Engineering** · FST Fès · 2024–2026, *mention Bien*
-- **[Introduction to Cybersecurity](https://rjeb-anas.github.io/Portfolio/#certification)** · Cisco Networking Academy · Course completed in December 2026
+- **[Introduction to Cybersecurity](https://rjeb-anas.github.io/Portfolio/#certification)** · Cisco Networking Academy · December 17, 2026 · [Course certificate (PDF)](https://rjeb-anas.github.io/Portfolio/Cisco-Introduction-to-Cybersecurity.pdf)
 
 ## Technical skills
 

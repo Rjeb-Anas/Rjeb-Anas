@@ -36,7 +36,7 @@ J’ai créé un catalogue de monuments historiques avec PHP et MySQL. Les visit
 
 - **Licence en cybersécurité** · FST de Fès · 2026–2027, en cours
 - **DEUST en génie informatique** · FST de Fès · 2024–2026, mention bien
-- **[Introduction to Cybersecurity](https://rjeb-anas.github.io/Portfolio/#certification)** · Cisco Networking Academy · Attestation de fin de cours obtenue en décembre 2026
+- **[Introduction to Cybersecurity](https://rjeb-anas.github.io/Portfolio/#certification)** · Cisco Networking Academy · 17 décembre 2026 · [Attestation de fin de cours (PDF)](https://rjeb-anas.github.io/Portfolio/Cisco-Introduction-to-Cybersecurity.pdf)
 
 ## Compétences techniques
 
