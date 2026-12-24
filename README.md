@@ -8,38 +8,41 @@
   <a href="https://github.com/Rjeb-Anas/Rjeb-Anas/blob/main/README.fr.md">Français</a>
 </p>
 
-I’m **Anass Rjeb**, a cybersecurity student at the Faculty of Sciences and Techniques in Fès, Morocco. I use PHP to build web applications and React to make network behavior visible through interactive simulations.
+I study cybersecurity at the Faculty of Sciences and Techniques in Fès, Morocco. I build web tools in PHP and interactive simulations in React to explore how networks work.
 
-I’m looking for an **internship in cybersecurity or networking**. [Get in touch on LinkedIn](https://www.linkedin.com/in/anass-rjeb-3346523b6/).
+**I’m looking for an internship in cybersecurity or networking.** [Contact me on LinkedIn](https://www.linkedin.com/in/anass-rjeb-3346523b6/).
 
-## Selected projects
+## Web applications
 
 ### [File Integrity Checker](https://github.com/Rjeb-Anas/FIC)
 
-I built a PHP tool that computes and compares the SHA-256 hashes of two files. To try it, compare a sample text file with a renamed copy, then change one character and run the comparison again.
+Does renaming a file change its contents? I built a PHP tool that compares two files using SHA-256. Try a renamed copy, then edit one character and compare the files again.
 
-[Try the checker ↗](https://fic.ct.ws/) · [File comparison logic](https://github.com/Rjeb-Anas/FIC/blob/main/comparer.php)
-
-### [VLAN & STP Simulator](https://github.com/Rjeb-Anas/STP-Protocol)
-
-Four interactive simulations show how switches prevent loops and respond to link failures. Follow the election of the root bridge and see which ports forward traffic as the topology changes.
-
-[Explore the simulations ↗](https://rjeb-anas.github.io/STP-Protocol/) · [React network component](https://github.com/Rjeb-Anas/STP-Protocol/blob/main/src/simulation/Network.jsx)
+[Compare two files](https://fic.ct.ws/) · [See the comparison code](https://github.com/Rjeb-Anas/FIC/blob/main/comparer.php)
 
 ### [Patrimoine](https://github.com/Rjeb-Anas/Patrimoine)
 
-I built a searchable catalogue of historic monuments using PHP and MySQL. Visitors can browse by city, country or category. Administrators can manage the records and their photo galleries.
+I built a catalogue of historic monuments with PHP and MySQL. Visitors can filter places by city, country or category. Administrators can update entries and photo galleries.
 
-[Browse the catalogue ↗](https://patrimoine.ct.ws/) · [Search and filtering code](https://github.com/Rjeb-Anas/Patrimoine/blob/main/catalogue.php)
+[Explore the catalogue](https://patrimoine.ct.ws/) · [See the search filters](https://github.com/Rjeb-Anas/Patrimoine/blob/main/catalogue.php)
 
-## Education & training
+## Interactive courses
+
+I created four courses in French. Each one lets you try a concept in your browser.
+
+- **[Networking fundamentals](https://rjeb-anas.github.io/Reseaux-Essentiels/)** — Follow a packet through a network and practise subnetting in 24 lessons and 8 workshops. [Source](https://github.com/Rjeb-Anas/Reseaux-Essentiels)
+- **[VLAN and STP simulator](https://rjeb-anas.github.io/STP-Protocol/)** — Disconnect a link and watch how switches select a new path. [Source](https://github.com/Rjeb-Anas/STP-Protocol) · [React simulation](https://github.com/Rjeb-Anas/STP-Protocol/blob/main/src/simulation/Network.jsx)
+- **[SSH and Telnet](https://rjeb-anas.github.io/SSH-Telnet-Protocols/)** — Trace a remote command and compare what each protocol sends across the network. [Source](https://github.com/Rjeb-Anas/SSH-Telnet-Protocols)
+- **[Hashing and encryption](https://rjeb-anas.github.io/Hachage-Chiffrement/)** — Verify a file’s integrity and encrypt a message in four simulations with six practice exercises. [Source](https://github.com/Rjeb-Anas/Hachage-Chiffrement)
+
+## Technical skills
+
+- **Security and networks** — File integrity, web security, TCP/IP, IPv4 and IPv6, VLANs, STP, Cisco Packet Tracer
+- **Programming and web** — PHP, JavaScript, React, HTML, CSS, Tailwind CSS, C, C++
+- **Systems and data** — Linux, Windows, Git, SQL, MySQL
+
+## Education and training
 
 - **Bachelor’s degree in Cybersecurity** · FST Fès · 2026–2027, in progress
 - **DEUST in Computer Engineering** · FST Fès · 2024–2026, *mention Bien*
 - **[Introduction to Cybersecurity](https://rjeb-anas.github.io/Portfolio/#certification)** · Cisco Networking Academy · December 17, 2026 · [Course certificate (PDF)](https://rjeb-anas.github.io/Portfolio/Cisco-Introduction-to-Cybersecurity.pdf)
-
-## Technical skills
-
-- **Security & networks** — File integrity, web security fundamentals, TCP/IP, IPv4 subnetting, VLANs, STP, Cisco Packet Tracer
-- **Programming & web** — PHP, JavaScript, React, HTML, CSS, C, C++
-- **Systems & data** — Linux, Windows, Git, SQL, MySQL

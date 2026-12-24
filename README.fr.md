@@ -8,38 +8,41 @@
   <a href="https://github.com/Rjeb-Anas">English</a>
 </p>
 
-Je suis **Anass Rjeb**, étudiant en licence de cybersécurité à la Faculté des sciences et techniques de Fès. Je développe des applications web en PHP et je crée des simulations interactives avec React pour visualiser le fonctionnement des réseaux.
+J’étudie la cybersécurité à la Faculté des sciences et techniques de Fès. Je développe des outils web en PHP et des simulations interactives en React pour comprendre le fonctionnement des réseaux.
 
-Je recherche un **stage en cybersécurité ou en réseaux**. [Me contacter sur LinkedIn](https://www.linkedin.com/in/anass-rjeb-3346523b6/).
+**Je recherche un stage en cybersécurité ou en réseaux.** [Écrivez-moi sur LinkedIn](https://www.linkedin.com/in/anass-rjeb-3346523b6/).
 
-## Projets sélectionnés
+## Applications web
 
 ### [File Integrity Checker](https://github.com/Rjeb-Anas/FIC)
 
-J’ai développé un outil PHP qui calcule et compare les empreintes SHA-256 de deux fichiers. Pour le tester, comparez un fichier texte d’essai avec sa copie renommée, puis changez un seul caractère et relancez la comparaison.
+Renommer un fichier change-t-il son contenu ? J’ai créé un outil en PHP qui compare les empreintes SHA-256 de deux fichiers. Essayez avec une copie renommée, puis modifiez un caractère et relancez la comparaison.
 
-[Essayer l’outil ↗](https://fic.ct.ws/) · [Code de comparaison](https://github.com/Rjeb-Anas/FIC/blob/main/comparer.php)
-
-### [Simulateur VLAN et STP](https://github.com/Rjeb-Anas/STP-Protocol)
-
-Quatre simulations interactives montrent comment les commutateurs évitent les boucles et réagissent à une panne. Suivez l’élection du pont racine et observez quels ports transmettent le trafic lorsque la topologie change.
-
-[Explorer les simulations ↗](https://rjeb-anas.github.io/STP-Protocol/) · [Composant réseau en React](https://github.com/Rjeb-Anas/STP-Protocol/blob/main/src/simulation/Network.jsx)
+[Comparer deux fichiers](https://fic.ct.ws/) · [Voir le code de comparaison](https://github.com/Rjeb-Anas/FIC/blob/main/comparer.php)
 
 ### [Patrimoine](https://github.com/Rjeb-Anas/Patrimoine)
 
-J’ai créé un catalogue de monuments historiques avec PHP et MySQL. Les visiteurs peuvent filtrer les lieux par ville, pays ou catégorie. Une interface d’administration permet de gérer les fiches et leurs galeries de photos.
+J’ai développé un catalogue de monuments historiques en PHP et MySQL. Les visiteurs peuvent filtrer les lieux par ville, pays ou catégorie. Les administrateurs peuvent mettre à jour les fiches et leurs galeries de photos.
 
-[Parcourir le catalogue ↗](https://patrimoine.ct.ws/) · [Code des filtres de recherche](https://github.com/Rjeb-Anas/Patrimoine/blob/main/catalogue.php)
+[Explorer le catalogue](https://patrimoine.ct.ws/) · [Voir le code des filtres](https://github.com/Rjeb-Anas/Patrimoine/blob/main/catalogue.php)
+
+## Cours interactifs
+
+J’ai conçu quatre cours en français pour expérimenter directement dans le navigateur.
+
+- **[L’essentiel des réseaux](https://rjeb-anas.github.io/Reseaux-Essentiels/)** — Suivez le trajet d’un paquet et apprenez à calculer des sous-réseaux au fil de 24 leçons et 8 ateliers. [Code source](https://github.com/Rjeb-Anas/Reseaux-Essentiels)
+- **[Simulateur VLAN et STP](https://rjeb-anas.github.io/STP-Protocol/)** — Coupez une liaison et observez comment les commutateurs choisissent un nouveau chemin. [Code source](https://github.com/Rjeb-Anas/STP-Protocol) · [Simulation React](https://github.com/Rjeb-Anas/STP-Protocol/blob/main/src/simulation/Network.jsx)
+- **[SSH et Telnet](https://rjeb-anas.github.io/SSH-Telnet-Protocols/)** — Suivez une commande à distance et comparez les données que chaque protocole transmet sur le réseau. [Code source](https://github.com/Rjeb-Anas/SSH-Telnet-Protocols)
+- **[Hachage et chiffrement](https://rjeb-anas.github.io/Hachage-Chiffrement/)** — Vérifiez l’intégrité d’un fichier et chiffrez un message à travers quatre simulations et six exercices corrigés. [Code source](https://github.com/Rjeb-Anas/Hachage-Chiffrement)
+
+## Compétences techniques
+
+- **Sécurité et réseaux** — Intégrité des fichiers, sécurité web, TCP/IP, IPv4 et IPv6, VLAN, STP, Cisco Packet Tracer
+- **Programmation et web** — PHP, JavaScript, React, HTML, CSS, Tailwind CSS, C, C++
+- **Systèmes et données** — Linux, Windows, Git, SQL, MySQL
 
 ## Formation et attestation
 
 - **Licence en cybersécurité** · FST de Fès · 2026–2027, en cours
 - **DEUST en génie informatique** · FST de Fès · 2024–2026, mention bien
 - **[Introduction to Cybersecurity](https://rjeb-anas.github.io/Portfolio/#certification)** · Cisco Networking Academy · 17 décembre 2026 · [Attestation de fin de cours (PDF)](https://rjeb-anas.github.io/Portfolio/Cisco-Introduction-to-Cybersecurity.pdf)
-
-## Compétences techniques
-
-- **Sécurité et réseaux** — Intégrité des fichiers, bases de la sécurité web, TCP/IP, sous-réseaux IPv4, VLAN, STP, Cisco Packet Tracer
-- **Programmation et web** — PHP, JavaScript, React, HTML, CSS, C, C++
-- **Systèmes et données** — Linux, Windows, Git, SQL, MySQL
