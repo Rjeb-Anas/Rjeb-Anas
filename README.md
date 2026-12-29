@@ -1,48 +1,65 @@
-<a href="https://rjeb-anas.github.io/Portfolio/">
-  <img src="./assets/anass-en.png" width="100%" alt="Anass Rjeb · Cybersecurity, networking and web development · Fès, Morocco">
+<a href="https://anassr.tech/">
+  <img src="./assets/anass-en.png" width="100%" alt="Anass Rjeb · Cybersecurity and networking · Fès, Morocco">
 </a>
 
 <p align="center">
-  <a href="https://rjeb-anas.github.io/Portfolio/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/anass-rjeb-3346523b6/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://anassr.tech/"><strong>anassr.tech</strong></a> &nbsp; · &nbsp;
+  <a href="https://anassr.tech/#contact">Contact</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/anass-rjeb-3346523b6/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://github.com/Rjeb-Anas/Rjeb-Anas/blob/main/README.fr.md">Français</a>
 </p>
 
-I study cybersecurity at the Faculty of Sciences and Techniques in Fès, Morocco. I build web tools in PHP and interactive simulations in React to explore how networks work.
+I’m Anass, a cybersecurity student at the Faculty of Sciences and Techniques in Fès. I build small tools to test what I learn, from checking whether two files have the same hash to simulating a network outage.
 
-**I’m looking for an internship in cybersecurity or networking.** [Contact me on LinkedIn](https://www.linkedin.com/in/anass-rjeb-3346523b6/).
+**I’m looking for an internship in cybersecurity or networking.** [Get in touch](https://anassr.tech/#contact)
 
-## Web applications
+## Selected projects
 
-### [File Integrity Checker](https://github.com/Rjeb-Anas/FIC)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rjeb-Anas/FIC"><img src="./assets/fic.png" width="100%" alt="File Integrity Checker"></a>
+      <p><strong><a href="https://github.com/Rjeb-Anas/FIC">File Integrity Checker</a></strong></p>
+      <p>Rename a copy of a file, then edit one character. Compare the SHA-256 hashes after each change.</p>
+      <p><a href="https://fic.ct.ws/">Compare files</a> &nbsp;·&nbsp; <a href="https://github.com/Rjeb-Anas/FIC">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rjeb-Anas/STP-Protocol"><img src="./assets/stp.png" width="100%" alt="VLAN &amp; STP"></a>
+      <p><strong><a href="https://github.com/Rjeb-Anas/STP-Protocol">VLAN &amp; STP</a></strong></p>
+      <p>Disconnect two switches in the simulator and watch STP restore connectivity without creating a loop.</p>
+      <p><a href="https://rjeb-anas.github.io/STP-Protocol/">Run the simulation</a> &nbsp;·&nbsp; <a href="https://github.com/Rjeb-Anas/STP-Protocol">Source</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rjeb-Anas/ClubConnect"><img src="./assets/club.png" width="100%" alt="ClubConnect"></a>
+      <p><strong><a href="https://github.com/Rjeb-Anas/ClubConnect">ClubConnect</a></strong></p>
+      <p>I built a directory for students at FST Fès to find campus clubs, explore their activities and apply to join.</p>
+      <p><a href="https://clubconnect.site.je/">Explore the clubs</a> &nbsp;·&nbsp; <a href="https://github.com/Rjeb-Anas/ClubConnect">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rjeb-Anas/Patrimoine"><img src="./assets/patrimoine.png" width="100%" alt="Patrimoine"></a>
+      <p><strong><a href="https://github.com/Rjeb-Anas/Patrimoine">Patrimoine</a></strong></p>
+      <p>Explore historic monuments by country, city or category. I built the search filters and photo galleries in PHP and MySQL.</p>
+      <p><a href="https://patrimoine.ct.ws/">Browse the catalogue</a> &nbsp;·&nbsp; <a href="https://github.com/Rjeb-Anas/Patrimoine">Source</a></p>
+    </td>
+  </tr>
+</table>
 
-Does renaming a file change its contents? I built a PHP tool that compares two files using SHA-256. Try a renamed copy, then edit one character and compare the files again.
+## Interactive labs in French
 
-[Compare two files](https://fic.ct.ws/) · [See the comparison code](https://github.com/Rjeb-Anas/FIC/blob/main/comparer.php)
-
-### [Patrimoine](https://github.com/Rjeb-Anas/Patrimoine)
-
-I built a catalogue of historic monuments with PHP and MySQL. Visitors can filter places by city, country or category. Administrators can update entries and photo galleries.
-
-[Explore the catalogue](https://patrimoine.ct.ws/) · [See the search filters](https://github.com/Rjeb-Anas/Patrimoine/blob/main/catalogue.php)
-
-## Interactive courses
-
-I created four courses in French. Each one lets you try a concept in your browser.
-
-- **[Networking fundamentals](https://rjeb-anas.github.io/Reseaux-Essentiels/)** — Follow a packet through a network and practise subnetting in 24 lessons and 8 workshops. [Source](https://github.com/Rjeb-Anas/Reseaux-Essentiels)
-- **[VLAN and STP simulator](https://rjeb-anas.github.io/STP-Protocol/)** — Disconnect a link and watch how switches select a new path. [Source](https://github.com/Rjeb-Anas/STP-Protocol) · [React simulation](https://github.com/Rjeb-Anas/STP-Protocol/blob/main/src/simulation/Network.jsx)
-- **[SSH and Telnet](https://rjeb-anas.github.io/SSH-Telnet-Protocols/)** — Trace a remote command and compare what each protocol sends across the network. [Source](https://github.com/Rjeb-Anas/SSH-Telnet-Protocols)
-- **[Hashing and encryption](https://rjeb-anas.github.io/Hachage-Chiffrement/)** — Verify a file’s integrity and encrypt a message in four simulations with six practice exercises. [Source](https://github.com/Rjeb-Anas/Hachage-Chiffrement)
+- **[Networking fundamentals](https://rjeb-anas.github.io/Reseaux-Essentiels/)** — Follow a packet through a network and practise IPv4 and IPv6 subnetting. [Source](https://github.com/Rjeb-Anas/Reseaux-Essentiels)
+- **[SSH and Telnet](https://rjeb-anas.github.io/SSH-Telnet-Protocols/)** — Compare what travels over the network when you run the same command with each protocol. [Source](https://github.com/Rjeb-Anas/SSH-Telnet-Protocols)
+- **[Hashing and encryption](https://rjeb-anas.github.io/Hachage-Chiffrement/)** — Change a file and inspect its hash, then encrypt and decrypt a message. [Source](https://github.com/Rjeb-Anas/Hachage-Chiffrement)
 
 ## Technical skills
 
-- **Security and networks** — File integrity, web security, TCP/IP, IPv4 and IPv6, VLANs, STP, Cisco Packet Tracer
-- **Programming and web** — PHP, JavaScript, React, HTML, CSS, Tailwind CSS, C, C++
+- **Security and networking** — TCP/IP, IPv4, IPv6, VLAN, STP, SSH, Cisco Packet Tracer
+- **Development** — PHP, JavaScript, React, Tailwind CSS, C, C++
 - **Systems and data** — Linux, Windows, Git, SQL, MySQL
 
 ## Education and training
 
-- **Bachelor’s degree in Cybersecurity** · FST Fès · 2026–2027, in progress
-- **DEUST in Computer Engineering** · FST Fès · 2024–2026, *mention Bien*
-- **[Introduction to Cybersecurity](https://rjeb-anas.github.io/Portfolio/#certification)** · Cisco Networking Academy · December 17, 2026 · [Course certificate (PDF)](https://rjeb-anas.github.io/Portfolio/Cisco-Introduction-to-Cybersecurity.pdf)
+- **Bachelor’s degree in cybersecurity** · FST Fès · 2026–2027, in progress
+- **DEUST in computer engineering** · FST Fès · 2024–2026 · with honours
+- **[Introduction to Cybersecurity](https://anassr.tech/#certification)** · Cisco Networking Academy · December 2026 · [Certificate (PDF)](https://anassr.tech/Cisco-Introduction-to-Cybersecurity.pdf)
